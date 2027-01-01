@@ -26,3 +26,5 @@ next-env.d.ts
 *.webm
 .DS_Store
 Thumbs.db
+!docs/opa-logo.webp
+!docs/visit-website.svg
