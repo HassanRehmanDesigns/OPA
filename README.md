@@ -2,7 +2,7 @@
 
 <img src="./docs/opa-logo.webp" width="220" alt="Opa Bar + Mezze">
 
-**Greek dining. Riverside atmosphere. A considered digital experience.**
+### **Greek dining. Riverside atmosphere. A considered digital experience.**
 
 A responsive restaurant website presenting food and drinks, dining experiences, private functions, and reservation options.
 
