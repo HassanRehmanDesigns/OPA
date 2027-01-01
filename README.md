@@ -49,4 +49,10 @@ DM Serif Display and DM Sans support the restaurant's editorial presentation, pa
 
 ---
 
-<p align="center"><strong>Opa Bar + Mezze</strong><br>Explore the menus. Discover the venue. Plan your visit.</p>
+<div align="center">
+
+### **Opa Bar + Mezze**
+
+Explore the menus. Discover the venue. Plan your visit.
+
+</div>
